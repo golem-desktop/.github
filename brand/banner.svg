@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <rect width="1280" height="640" fill="#0f172a"/>
+  <g transform="translate(70 128) scale(0.75)">
+    <rect x="56" y="88" width="400" height="320" rx="28" fill="#1e293b" stroke="#334155" stroke-width="12"/>
+    <path d="M56 148H456" stroke="#334155" stroke-width="12"/>
+    <circle cx="96" cy="118" r="9" fill="#475569"/>
+    <circle cx="126" cy="118" r="9" fill="#475569"/>
+    <path d="M168 196H344L364 236V340H148V236Z" fill="#94a3b8" stroke="#0f172a" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M148 236H364" stroke="#64748b" stroke-width="10"/>
+    <path d="M212 196L200 236M300 196L314 236M190 300L232 280M330 312L296 290" stroke="#64748b" stroke-width="8" stroke-linecap="round"/>
+    <rect x="196" y="252" width="40" height="24" rx="6" fill="#22d3ee"/>
+    <rect x="276" y="252" width="40" height="24" rx="6" fill="#22d3ee"/>
+    <path d="M330 344L330 452L360 424L380 468L404 458L384 414L424 412Z" fill="#f8fafc" stroke="#0f172a" stroke-width="10" stroke-linejoin="round"/>
+  </g>
+  <g font-family="DejaVu Sans, Liberation Sans, sans-serif">
+    <text x="459" y="300" font-size="96" font-weight="bold" fill="#ffffff">golem</text>
+    <text x="463" y="372" font-size="34" fill="#cbd5e1">A hidden GNOME desktop that an agent</text>
+    <text x="463" y="420" font-size="34" fill="#cbd5e1">drives from the command line</text>
+  </g>
+</svg>
